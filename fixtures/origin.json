@@ -1,0 +1,39 @@
+{
+  "lots": {
+    "LOT7": {
+      "grove": "G7",
+      "intake": "IN7",
+      "variety": "陈皮",
+      "note": "合成样例：同一果园、同一入库批"
+    }
+  },
+  "tests": {
+    "T7": {
+      "bag": "B01",
+      "lot": "LOT7",
+      "grade": "A",
+      "scope": ["B01"],
+      "weighedG": 7500,
+      "revision": 1,
+      "sampledAt": "2026-11-01"
+    },
+    "T8": {
+      "bag": "B02",
+      "lot": "LOT7",
+      "grade": "A",
+      "scope": ["B02"],
+      "weighedG": 5000,
+      "revision": 1,
+      "sampledAt": "2026-11-01"
+    },
+    "T9": {
+      "bag": "B03",
+      "lot": "LOT7",
+      "grade": "B",
+      "scope": ["B03"],
+      "weighedG": 4000,
+      "revision": 1,
+      "sampledAt": "2026-11-01"
+    }
+  }
+}

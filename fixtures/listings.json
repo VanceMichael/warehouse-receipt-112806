@@ -1,0 +1,14 @@
+{
+  "listings": [
+    {
+      "listing": "M6",
+      "seller": "H1",
+      "buyer": "H5",
+      "consignment": "P6",
+      "grams": 7500,
+      "targetGrade": "A",
+      "fenPerKg": 8000,
+      "note": "合成样例：买家与卖家在市场上就明确重量和验收等级达成一致"
+    }
+  ]
+}
