@@ -1,0 +1,43 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/warehouse/packing/P6",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "phase": "split",
+            "parent": "B01",
+            "parts": [
+              {
+                "bag": "B01A",
+                "g": 2500,
+                "code": "QR121"
+              },
+              {
+                "bag": "B01B",
+                "g": 4900,
+                "code": "QR122"
+              }
+            ],
+            "lossG": 100
+          }
+        ],
+        [
+          200,
+          {
+            "phase": "loaded",
+            "manifest": "MAN9",
+            "bags": [
+              "B02"
+            ],
+            "partial": true
+          }
+        ]
+      ],
+      "notes": "回报中标识符按仓库为准。split 表示分袋贴签已发生，loaded 逐袋确认实物交接。"
+    }
+  ]
+}

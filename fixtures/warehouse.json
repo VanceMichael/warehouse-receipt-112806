@@ -1,0 +1,29 @@
+[
+  {
+    "bag": "B01",
+    "lot": "LOT7",
+    "g": 7500,
+    "grade": "A",
+    "test": "T7",
+    "owner": "H1",
+    "code": "QR101"
+  },
+  {
+    "bag": "B02",
+    "lot": "LOT7",
+    "g": 5000,
+    "grade": "A",
+    "test": "T8",
+    "owner": "H1",
+    "code": "QR102"
+  },
+  {
+    "bag": "B03",
+    "lot": "LOT7",
+    "g": 4000,
+    "grade": "B",
+    "test": "T9",
+    "owner": "H1",
+    "code": "QR103"
+  }
+]

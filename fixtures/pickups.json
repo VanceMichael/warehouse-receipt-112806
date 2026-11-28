@@ -1,0 +1,10 @@
+{
+  "listing": "M6",
+  "buyer": "H5",
+  "seller": "H1",
+  "grams": 7500,
+  "targetGrade": "A",
+  "fenPerKg": 8000,
+  "consignment": "P6",
+  "codeLineage": "仓库重贴码可在子袋数不固定时逐袋回报。需准确达到委托克数，经买方确认可以逐袋部分履行。每袋应付金额按实际克数计，合计金额以分向下取整，历史已交割金额固定。"
+}

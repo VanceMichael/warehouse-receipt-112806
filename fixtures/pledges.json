@@ -1,0 +1,24 @@
+[
+  {
+    "pledge": "L2",
+    "action": "hold",
+    "bags": [
+      "B02"
+    ]
+  },
+  {
+    "pledge": "L2",
+    "action": "release",
+    "bags": [
+      "B02"
+    ]
+  },
+  {
+    "evidence": "T7",
+    "event": "grade_withdrawn",
+    "scope": [
+      "B01"
+    ],
+    "revision": 2
+  }
+]
